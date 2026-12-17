@@ -86,7 +86,7 @@ export default function SunScene() {
       <div className="hill front" />
       <div className="ground" />
       <span className="scene-hint">Follow the sunshine ☀</span>
-      <span className="scene-caption">Move the sun to change the sky.</span>
+      <span smallclassName="scene-caption" aria-setsize={48}>Move the sun to change the sky.</span>
     </div>
   )
 }
